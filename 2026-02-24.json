@@ -1,0 +1,132 @@
+{
+  "weekRange": "Feb 24 \u2013 Mar 2",
+  "lastUpdated": "2026-02-24",
+  "city": "Atlanta",
+  "heroTitle": "Your Atlanta guide this week",
+  "heroSubtitle": "Curated picks for plans that actually happen.",
+  "heroImage": "https://images.unsplash.com/photo-1506807803488-8eafc15323a8?auto=format&fit=crop&w=2400&q=70",
+  "areas": [
+    "Midtown",
+    "Old Fourth Ward",
+    "Virginia-Highland",
+    "Inman Park",
+    "West Midtown",
+    "Downtown"
+  ],
+  "items": [
+    {
+      "id": "beltline-dessert",
+      "title": "BeltLine sunset walk + dessert",
+      "category": "top",
+      "area": "Old Fourth Ward",
+      "when": "anytime",
+      "dateStart": null,
+      "dateEnd": null,
+      "tags": [
+        "Easy",
+        "Date vibe"
+      ],
+      "desc": "A low-effort classic that always works.",
+      "image": "https://images.unsplash.com/photo-1520975958225-5a36a0a3b03a?auto=format&fit=crop&w=2000&q=70",
+      "links": {
+        "maps": "https://www.google.com/maps",
+        "details": null
+      }
+    },
+    {
+      "id": "market-night",
+      "title": "Pop-up market night",
+      "category": "events",
+      "area": "West Midtown",
+      "when": "weekend",
+      "dateStart": "2026-02-28T18:00:00-05:00",
+      "dateEnd": "2026-02-28T22:00:00-05:00",
+      "tags": [
+        "Free",
+        "Shopping"
+      ],
+      "desc": "Vendors, snacks, music. Quick hang energy.",
+      "image": "https://images.unsplash.com/photo-1520975682031-a7a5e1b5d3a8?auto=format&fit=crop&w=2000&q=70",
+      "links": {
+        "maps": "https://www.google.com/maps",
+        "details": "https://example.com"
+      }
+    },
+    {
+      "id": "taco-crawl",
+      "title": "Taco crawl in the neighborhood",
+      "category": "food",
+      "area": "Virginia-Highland",
+      "when": "tonight",
+      "dateStart": null,
+      "dateEnd": null,
+      "tags": [
+        "Casual",
+        "Budget"
+      ],
+      "desc": "Pick 2\u20133 spots and keep it moving.",
+      "image": "https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=2000&q=70",
+      "links": {
+        "maps": "https://www.google.com/maps",
+        "details": null
+      }
+    },
+    {
+      "id": "park-loop",
+      "title": "Easy park loop + coffee",
+      "category": "outdoor",
+      "area": "Midtown",
+      "when": "anytime",
+      "dateStart": null,
+      "dateEnd": null,
+      "tags": [
+        "Low effort",
+        "Daytime"
+      ],
+      "desc": "A reset walk that feels like a mini trip.",
+      "image": "https://images.unsplash.com/photo-1526481280695-3c687fd5432c?auto=format&fit=crop&w=2000&q=70",
+      "links": {
+        "maps": "https://www.google.com/maps",
+        "details": null
+      }
+    },
+    {
+      "id": "live-jazz",
+      "title": "Late-night live jazz",
+      "category": "nightlife",
+      "area": "Downtown",
+      "when": "weekend",
+      "dateStart": null,
+      "dateEnd": null,
+      "tags": [
+        "Music",
+        "Vibes"
+      ],
+      "desc": "Show up early if you want a seat.",
+      "image": "https://images.unsplash.com/photo-1521337581100-8ca9a73a5b07?auto=format&fit=crop&w=2000&q=70",
+      "links": {
+        "maps": "https://www.google.com/maps",
+        "details": null
+      }
+    },
+    {
+      "id": "inman-park-stroll",
+      "title": "Inman Park stroll + bookstore stop",
+      "category": "neighborhoods",
+      "area": "Inman Park",
+      "when": "anytime",
+      "dateStart": null,
+      "dateEnd": null,
+      "tags": [
+        "Local",
+        "Chill"
+      ],
+      "desc": "A simple way to feel like you discovered something.",
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=2000&q=70",
+      "links": {
+        "maps": "https://www.google.com/maps",
+        "details": null
+      }
+    }
+  ]
+}
